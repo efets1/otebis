@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.env
+venv/
+env/
+.venv/
+.env
+
+# Node / React
+node_modules/
+dist/
+dist-ssr/
+*.local
+.eslintcache
+.stylelintcache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+postgres_data/
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.bak
+*.tmp
+*.log
+
+# Project specific
+db_data/
+kafka_data/
+zookeeper_data/
